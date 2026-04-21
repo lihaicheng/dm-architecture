@@ -1,0 +1,12 @@
+# macOS 系统文件
+.DS_Store
+
+# Obsidian 本地配置（不同步）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/obsidian-git/data.json
+.obsidian/cache
+.trash/
+
+# 如果你有大文件/附件，视情况忽略
+# attachments/
